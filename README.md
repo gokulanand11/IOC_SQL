@@ -1,0 +1,27 @@
+# IOC_Sql
+
+SQL practice materials covering joins, table definitions, and sample data.
+
+## Files
+
+### `Joins.sql`
+
+A MySQL script that creates the `join_demo` database, adds sample `customers` and `orders` tables, and demonstrates:
+
+- `INNER JOIN`, `LEFT JOIN`, and `RIGHT JOIN`
+- A `FULL OUTER JOIN` workaround using `UNION`
+- `CROSS JOIN` and `SELF JOIN`
+
+The sample data includes a customer with no orders and an order with no matching customer to show how outer joins behave.
+
+> **Warning:** The script drops existing `orders` and `customers` tables in the selected database before recreating them. Run it only in a test environment or a database where those tables can be removed.
+
+### `SQL-QUERY.pdf`
+
+A six-page reference containing SQL table definitions, sample inserts, and join examples for orders, products, customers, employees, students, courses, and locations. It includes multi-table joins and an employee manager relationship.
+
+The PDF contains separate examples rather than one ready-to-run script; create referenced tables in the correct order before running dependent statements.
+
+## Running the SQL script
+
+Run `Joins.sql` with a MySQL client or MySQL Workbench. The database-creation statement may require permission to create databases.
